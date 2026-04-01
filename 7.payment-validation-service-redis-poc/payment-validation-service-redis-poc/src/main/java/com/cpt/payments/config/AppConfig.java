@@ -1,0 +1,21 @@
+package com.cpt.payments.config;
+
+import org.modelmapper.ModelMapper;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+
+import com.google.gson.Gson;
+
+@Configuration
+public class AppConfig {
+
+	@Bean
+	public ModelMapper getModelMapper() {
+		return new ModelMapper();
+	}
+	
+	@Bean
+	public Gson getGson() {
+		return new Gson();
+	}
+}
