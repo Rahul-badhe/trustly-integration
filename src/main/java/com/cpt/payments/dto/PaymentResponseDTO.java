@@ -4,6 +4,8 @@ public class PaymentResponseDTO {
 	
 	private String redirectUrl;
 	
+	
+	
 	public void setRedirectUrl(String redirectUrl) {
 		this.redirectUrl = redirectUrl;
 	}
